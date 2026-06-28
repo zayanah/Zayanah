@@ -13,8 +13,8 @@ Motivated MCA student with a strong foundation in programming, databases, and so
 
 ---
 
-- 🔭 Currently working as **Trainee Software Engineer** at **Inventeron Technology**
-- 🌱 Learning: **Cloud Computing, Advanced Cyber Security**
+- 🔭 Currently working as **Full Stack Development Intern**
+- 🌱 Learning: **Cloud Computing, Data Analytics**
 - 💬 Ask me about: **Software development, database management, cloud computing.**
 - 📍 Based in: **Bengaluru, Karnataka, India**
 - 📫 Reach me: [zayanahkhan0@gmail.com](mailto:zayanahkhan0@gmail.com)
